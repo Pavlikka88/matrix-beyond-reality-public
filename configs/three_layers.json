@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "seed": 20261212,
+  "host_ticks": 24,
+  "pulse_ticks": [2, 7, 8, 15, 20],
+  "engine_ratio": 2,
+  "root_ratio": 2,
+  "size": 32,
+  "density": 0.55,
+  "threshold": 0.42,
+  "base_noise": 0.16,
+  "gain": 0.8,
+  "false_positive": 0.01,
+  "false_negative": 0.03
+}

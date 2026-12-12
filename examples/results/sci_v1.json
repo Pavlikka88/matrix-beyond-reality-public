@@ -1,0 +1,1812 @@
+{
+  "blocks": [
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.13873036213507578,
+          "calibration_gap": 0.021574582806597218,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.16346793838325024,
+            "pulse": 0.5689620905695124,
+            "repair": 0.5623351446188083,
+            "triplet": 0.43354949146269917
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.542631796136574,
+          "quiet_abstain": true,
+          "rate_error": 0.0,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.4907293733805293,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3775057740013101
+        },
+        "passive": {
+          "brier": 0.1642770624780595,
+          "calibration_gap": 0.09822453703298611,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.183762220837517,
+            "pulse": 0.5760489151655952,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6434622072196637
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5609873575360227,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.3254667152667963,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.48818186737724956
+        },
+        "random": {
+          "brier": 0.13878875328407267,
+          "calibration_gap": 0.021248164927083327,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.16523637931217727,
+            "pulse": 0.5689831751004388,
+            "repair": 0.5623351446188083,
+            "triplet": 0.43355034440216655
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5425925651482308,
+          "quiet_abstain": true,
+          "rate_error": 0.07,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5173475789074984,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3823634082681775
+        },
+        "symbolic": {
+          "brier": 0.1387529845028433,
+          "calibration_gap": 0.021957124390972214,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.1640883228247204,
+            "pulse": 0.5689652907741899,
+            "repair": 0.5623351446188083,
+            "triplet": 0.43355034440216655
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.542631374362382,
+          "quiet_abstain": true,
+          "rate_error": 0.0,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.4785754280460876,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3767140453471033
+        }
+      },
+      "seed": 6000,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.43354949146269917,
+        "GUIDED": 0.4335499189998258
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.16638737536129086,
+          "calibration_gap": 0.03334784051979166,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.42097624110157617,
+            "pulse": 0.5988165655763261,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4275365762497193
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5671380793567179,
+          "quiet_abstain": true,
+          "rate_error": 0.019999999999999907,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.6045304323789947,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5487965846490225
+        },
+        "passive": {
+          "brier": 0.2060526540422956,
+          "calibration_gap": 0.12448958333229167,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.5975235556908128,
+            "pulse": 0.6000910235138414,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6522722205434023
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5829922385804227,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.24783866873585228,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.6552905804370697
+        },
+        "random": {
+          "brier": 0.16658966628951039,
+          "calibration_gap": 0.03224458576979167,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.42255394267904495,
+            "pulse": 0.5988111141870492,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4275274240709578
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5671386681655274,
+          "quiet_abstain": true,
+          "rate_error": 0.050000000000000044,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5756143141241927,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5483840297369252
+        },
+        "symbolic": {
+          "brier": 0.1667699005113465,
+          "calibration_gap": 0.03187222341458333,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.42403333940579546,
+            "pulse": 0.5988111929948629,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4275274240709578
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.567138497960022,
+          "quiet_abstain": true,
+          "rate_error": 0.050000000000000044,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.6222179914736158,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5483304160019005
+        }
+      },
+      "seed": 6001,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4275365762497193,
+        "GUIDED": 0.427529209407418
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.1353774164743133,
+          "calibration_gap": 0.025248833215277777,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.11331975163875747,
+            "pulse": 0.5953058333244268,
+            "repair": 0.5623351446188083,
+            "triplet": 0.39141854194625797
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5665832053123083,
+          "quiet_abstain": true,
+          "rate_error": 0.0,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.44269330539797863,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3771718616283425
+        },
+        "passive": {
+          "brier": 0.1671444750294484,
+          "calibration_gap": 0.11661342592395833,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.1855824591683442,
+            "pulse": 0.6018657754635404,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6520241816414188
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5908365608302966,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.28977580512939016,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.4797605440849112
+        },
+        "random": {
+          "brier": 0.13684952969457645,
+          "calibration_gap": 0.03447857798715278,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.15584959336598228,
+            "pulse": 0.5946912387614279,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3913899020837056
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5674202840457946,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.28977580512939016,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.4257398241303936
+        },
+        "symbolic": {
+          "brier": 0.1353826531046578,
+          "calibration_gap": 0.02541639241840278,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.11351618281496066,
+            "pulse": 0.5952818195839467,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3913899020837056
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5665838783649177,
+          "quiet_abstain": true,
+          "rate_error": 0.06999999999999995,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5672314082655776,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.37715953455483425
+        }
+      },
+      "seed": 6002,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.39141854194625797,
+        "GUIDED": 0.39141854194625797
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.15881120943647423,
+          "calibration_gap": 0.029417621426388894,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.33715016797387504,
+            "pulse": 0.5952047763535091,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4395750601166674
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5734434737068422,
+          "quiet_abstain": true,
+          "rate_error": 0.06999999999999995,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.536584197342526,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.46510030949728376
+        },
+        "passive": {
+          "brier": 0.18797083176903173,
+          "calibration_gap": 0.10722916666979167,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.3782909086729136,
+            "pulse": 0.603085148594527,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6671051541983496
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5923790716106511,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.3134208746043789,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5876714251909989
+        },
+        "random": {
+          "brier": 0.15874784910658343,
+          "calibration_gap": 0.028064151598958333,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.33263409249865844,
+            "pulse": 0.5991484379852576,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4395732647333752
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5759420853631092,
+          "quiet_abstain": true,
+          "rate_error": 0.0,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.4970128520653099,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.4648184348640513
+        },
+        "symbolic": {
+          "brier": 0.15851797540130685,
+          "calibration_gap": 0.026940751642708337,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.33399070859830376,
+            "pulse": 0.5951916289384699,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4395732647333752
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5734408001346427,
+          "quiet_abstain": true,
+          "rate_error": 0.06999999999999995,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.536914007750535,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.46470736099562593
+        }
+      },
+      "seed": 6003,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4395750601166674,
+        "GUIDED": 0.4395736317286787
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.1363901463165891,
+          "calibration_gap": 0.03493591949895833,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07361110705265149,
+            "pulse": 0.6143207607879835,
+            "repair": 0.5623351446188083,
+            "triplet": 0.41548660159041456
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5808599442428565,
+          "quiet_abstain": true,
+          "rate_error": 0.36,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.4163747089968637,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.36671272374188746
+        },
+        "passive": {
+          "brier": 0.16523073403239977,
+          "calibration_gap": 0.11146180555659721,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.13734552177495188,
+            "pulse": 0.6221786986306316,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6458005658660447
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5999376447337785,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.28977580512939016,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.44301247030476304
+        },
+        "random": {
+          "brier": 0.1363810463021637,
+          "calibration_gap": 0.03523354234583333,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07294856875806753,
+            "pulse": 0.6144312372429016,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4154815834085404
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5801040805879808,
+          "quiet_abstain": true,
+          "rate_error": 0.21999999999999997,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.43845944022069266,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.36672396658609996
+        },
+        "symbolic": {
+          "brier": 0.1364058129423864,
+          "calibration_gap": 0.03482218513020833,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07401379062738682,
+            "pulse": 0.6143207891135827,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4154815834085404
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5809331955625819,
+          "quiet_abstain": true,
+          "rate_error": 0.36,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5477272952184664,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.36670255006008945
+        }
+      },
+      "seed": 6004,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.41548660159041456,
+        "GUIDED": 0.41548220989009393
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.15490393342567135,
+          "calibration_gap": 0.03716766133472222,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.39844783871070916,
+            "pulse": 0.5322709448366254,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4034359358738999
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.4927600171895729,
+          "quiet_abstain": true,
+          "rate_error": 0.030000000000000027,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5873281084621772,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.457563234273036
+        },
+        "passive": {
+          "brier": 0.18666408665531645,
+          "calibration_gap": 0.12470949073993057,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.46873552050108075,
+            "pulse": 0.5399975233299587,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6360457403921901
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5241491773826482,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.3013750339419615,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.543895057663693
+        },
+        "random": {
+          "brier": 0.15476643949111263,
+          "calibration_gap": 0.036520891805902775,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.39750668037575126,
+            "pulse": 0.5319377538170187,
+            "repair": 0.5623351446188083,
+            "triplet": 0.40343574274612304
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.4938027610652867,
+          "quiet_abstain": true,
+          "rate_error": 0.030000000000000027,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5506304255161267,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.45672655763749404
+        },
+        "symbolic": {
+          "brier": 0.15515933785426372,
+          "calibration_gap": 0.03858344488472222,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.4005873476648633,
+            "pulse": 0.5322718167346991,
+            "repair": 0.5623351446188083,
+            "triplet": 0.40343574274612304
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.49444245659854824,
+          "quiet_abstain": true,
+          "rate_error": 0.09999999999999998,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5865471880487219,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.45916401421970954
+        }
+      },
+      "seed": 6005,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4034359358738999,
+        "GUIDED": 0.40343413291168273
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.12954357376048115,
+          "calibration_gap": 0.028395261660416664,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07456463477472708,
+            "pulse": 0.5377451334041384,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4335536930985932
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.49794022497375906,
+          "quiet_abstain": true,
+          "rate_error": 0.10000000000000009,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.41927494406125726,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3185738451226984
+        },
+        "passive": {
+          "brier": 0.15690174097614978,
+          "calibration_gap": 0.10701620370381945,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.13821613885256778,
+            "pulse": 0.5415368502784896,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6532170326935184
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5331490266364642,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.28977580512939016,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.47924467920765146
+        },
+        "random": {
+          "brier": 0.1295298430432463,
+          "calibration_gap": 0.028833171517708325,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07712628252026851,
+            "pulse": 0.5359705745821272,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4335503444021665
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5003529956530322,
+          "quiet_abstain": true,
+          "rate_error": 0.38,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.39519125521932763,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3185201919722279
+        },
+        "symbolic": {
+          "brier": 0.129494674620238,
+          "calibration_gap": 0.028186155488541663,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07387098596154622,
+            "pulse": 0.5377353972323897,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4335503444021665
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.49795631528453016,
+          "quiet_abstain": true,
+          "rate_error": 0.030000000000000027,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5253114407766701,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3185774266860127
+        }
+      },
+      "seed": 6006,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4335536930985932,
+        "GUIDED": 0.433554432083382
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.1549094726844477,
+          "calibration_gap": 0.03438782621701389,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.4025539512156253,
+            "pulse": 0.5552671320232454,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3734260954175463
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.547006528781401,
+          "quiet_abstain": true,
+          "rate_error": 0.09999999999999998,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5964709598301092,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5379425617033655
+        },
+        "passive": {
+          "brier": 0.19701809257059422,
+          "calibration_gap": 0.1316180555545139,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.5391540946409655,
+            "pulse": 0.5568598430579947,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6529689937915348
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5523638493932959,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.39729514739145466,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.6292074224025448
+        },
+        "random": {
+          "brier": 0.15502500444052986,
+          "calibration_gap": 0.03648366374270833,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.40604229164276034,
+            "pulse": 0.555212906030573,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3733211410900795
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5466635467400566,
+          "quiet_abstain": true,
+          "rate_error": 0.17999999999999994,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.37320346606661986,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5266645914962184
+        },
+        "symbolic": {
+          "brier": 0.15432723901387047,
+          "calibration_gap": 0.03128280649930555,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.3989581694461428,
+            "pulse": 0.5552656093592652,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3733211410900795
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5472298428031753,
+          "quiet_abstain": true,
+          "rate_error": 0.039999999999999925,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.6347601666439958,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5294077004719508
+        }
+      },
+      "seed": 6007,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.3734260954175463,
+        "GUIDED": 0.37334676359873864
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.13121623325936424,
+          "calibration_gap": 0.027495706409027775,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07129349214240314,
+            "pulse": 0.5508793844259955,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4275418895670496
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5225541722148348,
+          "quiet_abstain": true,
+          "rate_error": 0.14,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.3940991701618987,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.31957890965259667
+        },
+        "passive": {
+          "brier": 0.159734238404622,
+          "calibration_gap": 0.10908912036770833,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.13295713657442063,
+            "pulse": 0.5551918302612416,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6615309682132898
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5429121766418897,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.34375878218534545,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.47924467920765146
+        },
+        "random": {
+          "brier": 0.13119922147643268,
+          "calibration_gap": 0.027404208684027778,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07069081782848981,
+            "pulse": 0.5508970458758946,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4275274240709578
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5245630603758314,
+          "quiet_abstain": true,
+          "rate_error": 0.14,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.43023741972378926,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.3195048320683534
+        },
+        "symbolic": {
+          "brier": 0.13122975019057065,
+          "calibration_gap": 0.027534970640277785,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.07166449995194024,
+            "pulse": 0.5509106674910951,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4275274240709578
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5230171629031142,
+          "quiet_abstain": true,
+          "rate_error": 0.14,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.45810306974301973,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.31960013349627364
+        }
+      },
+      "seed": 6008,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4275418895670496,
+        "GUIDED": 0.42756330258539477
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.14359884547097743,
+          "calibration_gap": 0.029139012753819436,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.23367608711312646,
+            "pulse": 0.5408199004994694,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4516021002326279
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5000473093985582,
+          "quiet_abstain": true,
+          "rate_error": 0.0,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.4032183572128204,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.42597373984642334
+        },
+        "passive": {
+          "brier": 0.16718762060583728,
+          "calibration_gap": 0.09250925925659723,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.23901163285947577,
+            "pulse": 0.5398919739617352,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6550593135359323
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5192244967003581,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.3433121703354994,
+          "triplet_fit": false,
+          "triplet_null": true,
+          "unseen_loss": 0.5248088186257314
+        },
+        "random": {
+          "brier": 0.1433804873999856,
+          "calibration_gap": 0.025643827333333324,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.22806270043568855,
+            "pulse": 0.5410478347865214,
+            "repair": 0.5623351446188083,
+            "triplet": 0.45161910539579264
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5002425352391249,
+          "quiet_abstain": true,
+          "rate_error": 0.0,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.3763600643432295,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.426529572778353
+        },
+        "symbolic": {
+          "brier": 0.14334588695308945,
+          "calibration_gap": 0.0251238767517361,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.22797350261424176,
+            "pulse": 0.540815770292096,
+            "repair": 0.5623351446188083,
+            "triplet": 0.45161910539579264
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.5000950120320024,
+          "quiet_abstain": true,
+          "rate_error": 0.07,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5225323707890694,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.42671615194289525
+        }
+      },
+      "seed": 6009,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4516021002326279,
+        "GUIDED": 0.4514646514509229
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.1446320888034443,
+          "calibration_gap": 0.04041514263923611,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.23792333547803798,
+            "pulse": 0.5361785173683341,
+            "repair": 0.5623351446188083,
+            "triplet": 0.4335475737483936
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.49999898030060164,
+          "quiet_abstain": true,
+          "rate_error": 0.13,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.4947120758097495,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5095093112732959
+        },
+        "passive": {
+          "brier": 0.1710135272409067,
+          "calibration_gap": 0.11650578703229166,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.2865963116975381,
+            "pulse": 0.5524366698181229,
+            "repair": 0.5623351446188083,
+            "triplet": 0.6300228200609814
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5392297148620309,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.2835295788732584,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.579189023681743
+        },
+        "random": {
+          "brier": 0.14479466945704492,
+          "calibration_gap": 0.04034828260173611,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.23933771220431604,
+            "pulse": 0.5366984827398521,
+            "repair": 0.5623351446188083,
+            "triplet": 0.43355034440216655
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5204536431629819,
+          "quiet_abstain": true,
+          "rate_error": 0.20000000000000007,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5684198042495792,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5076501193870683
+        },
+        "symbolic": {
+          "brier": 0.1450946276828175,
+          "calibration_gap": 0.04085825730798611,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.24241170555904634,
+            "pulse": 0.5365121444537562,
+            "repair": 0.5623351446188083,
+            "triplet": 0.43355034440216655
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.4999870915592039,
+          "quiet_abstain": true,
+          "rate_error": 0.27,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5012796616298194,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.5073291134562357
+        }
+      },
+      "seed": 6010,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.4335475737483936,
+        "GUIDED": 0.4335475737483936
+      }
+    },
+    {
+      "checks": {
+        "blind_replication": true,
+        "hybrid": true,
+        "passive": true,
+        "random": true,
+        "symbolic": true
+      },
+      "policies": {
+        "hybrid": {
+          "brier": 0.1497894633518983,
+          "calibration_gap": 0.041101651665625,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.44659292598632955,
+            "pulse": 0.5184019520617078,
+            "repair": 0.5623351446188083,
+            "triplet": 0.31926451141471945
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.4907989953912146,
+          "quiet_abstain": true,
+          "rate_error": 0.010000000000000009,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.467992003453521,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.45699639183584206
+        },
+        "passive": {
+          "brier": 0.20084872528656644,
+          "calibration_gap": 0.15453356481006944,
+          "count_error": null,
+          "false_signature": false,
+          "identifiable": false,
+          "loss": {
+            "patch": 0.6540965411463058,
+            "pulse": 0.518921387304052,
+            "repair": 0.5623351446188083,
+            "triplet": 0.629326046812849
+          },
+          "memory_abstain": true,
+          "memory_distinct": false,
+          "nonlinear_loss": 0.5071053843530703,
+          "quiet_abstain": true,
+          "rate_error": null,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.30717464834824715,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.62729801102902
+        },
+        "random": {
+          "brier": 0.15012846486097842,
+          "calibration_gap": 0.041607042968749994,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.447698713823415,
+            "pulse": 0.5194806129469803,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3191148581092012
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.4906057341366013,
+          "quiet_abstain": true,
+          "rate_error": 0.010000000000000009,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5901770677197317,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.45774095205266685
+        },
+        "symbolic": {
+          "brier": 0.14975716879635548,
+          "calibration_gap": 0.040838393496875,
+          "count_error": 0,
+          "false_signature": false,
+          "identifiable": true,
+          "loss": {
+            "patch": 0.4463909931729571,
+            "pulse": 0.5184152107596016,
+            "repair": 0.5623351446188083,
+            "triplet": 0.3191148581092012
+          },
+          "memory_abstain": true,
+          "memory_distinct": true,
+          "nonlinear_loss": 0.49059401950470743,
+          "quiet_abstain": true,
+          "rate_error": 0.010000000000000009,
+          "repair_abstain": true,
+          "repair_distinct": true,
+          "replication_loss": 0.5622018329481608,
+          "triplet_fit": true,
+          "triplet_null": true,
+          "unseen_loss": 0.4566535758597469
+        }
+      },
+      "seed": 6011,
+      "triplet_mode_loss": {
+        "BLIND_PARALLEL": 0.31926451141471945,
+        "GUIDED": 0.31918420584043744
+      }
+    }
+  ],
+  "development": false,
+  "protocol": "MATRIX-SCI-v1",
+  "provenance": {
+    "external_tokens": 0,
+    "guest_bytes": 12582912,
+    "guest_cpu_seconds_per_call": 1.0,
+    "model": "local-finite-v1+beta-mixture-v1",
+    "quickjs_ng": "0.18.0.2",
+    "runtime": {
+      "architecture": "amd64",
+      "byteorder": "little",
+      "implementation": "CPython",
+      "numpy": "2.5.5",
+      "python": "3.12.14",
+      "system": "Windows"
+    },
+    "source": {
+      "../engine.py": "cd9f7ff426a6714c9d27bc0aadd092fa6cbd72ca3b9aa78bb16ab8c9673dcc43",
+      "../files.py": "cf5620dbc83c91676515a24de683b91ca419e8be2163cde549d6ed65cc2fce1e",
+      "../layers.py": "5921fcde1a43bb24a9edc6022ceb945dc337e8237504b872f1c93be9016cb8d3",
+      "../model.py": "2b834328ddf04879991688937da9ed46fa2e2ea9da8cd5aaf659772e20c10f47",
+      "../randomness.py": "638d20b86e40154cd0042cbd3deb78ae98682c4a33af6a5aa1d7f4c0a162587b",
+      "benchmark.py": "42a18a177481a2036bb01334e51b20de8f6fe34e70fae43d21ea5b72d32197c0",
+      "evaluate.py": "eff0cfc33db7ae84296d12afc2950a339148e592f9b3920aeda79673f5d37b5d",
+      "exchange.py": "12d98913055f8c776ef4518ca6f2b5f7259259b3d6786199598fc0ec567c8763",
+      "guest.py": "9aa869419cc08eb9452cfcf4b8a8e248fafd043d314ac9bef6b0f27994fe03a9",
+      "lab.py": "8836dbf35e71375014504b708f36d5c4f6deb898203d5e204558a140923acf44",
+      "scientist.js": "2bedcc8b370ecb8896bead9073cace563d779eb8ffe228c105b04b3708216f7f",
+      "study.py": "1afcfdae10a9152112daf4f65326090fa387f36b904ea1f6ccca03736ec083a4"
+    }
+  },
+  "raw_sha256": "16091963e949a356936e76269863549600a667e4ffa3027bda6e7bef6c8f83bf",
+  "revision": "44deb5f98dda396dc5598744a2545e63df9623b3",
+  "summary": {
+    "blocks": 12,
+    "experiments": 7272,
+    "notebooks": 312,
+    "paired_hybrid_minus_symbolic": {
+      "losses": 5,
+      "mean": 4.271183824664885e-05,
+      "sd": 0.0007318066870742933,
+      "sign_p_two_sided": 0.7744140625,
+      "wins": 7
+    },
+    "policies": {
+      "hybrid": {
+        "brier": 0.1453575100400023,
+        "calibration_gap": 0.03188558834557292,
+        "count_error": {
+          "mean": 0,
+          "scored": 12
+        },
+        "false_signature": {
+          "blocks": 12,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.24249400665524085
+          ]
+        },
+        "identifiable": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "loss": {
+          "patch": 0.24779812263092243,
+          "pulse": 0.5620144159359395,
+          "repair": 0.5623351446188083,
+          "triplet": 0.41249483922654906
+        },
+        "mean_loss": 0.44616063060305483,
+        "memory_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "memory_distinct": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "nonlinear_loss": 0.53181356058377,
+        "quiet_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "rate_error": {
+          "mean": 0.08,
+          "scored": 12
+        },
+        "repair_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "repair_distinct": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "replication_loss": 0.4878339697073688,
+        "triplet_fit": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "triplet_null": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "unseen_loss": 0.430118770602092
+      },
+      "passive": {
+        "brier": 0.17750364909093566,
+        "calibration_gap": 0.1161666666650463,
+        "count_error": {
+          "mean": null,
+          "scored": 0
+        },
+        "false_signature": {
+          "blocks": 12,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.24249400665524085
+          ]
+        },
+        "identifiable": {
+          "blocks": 12,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.24249400665524085
+          ]
+        },
+        "loss": {
+          "patch": 0.32843933686807447,
+          "pulse": 0.5673421366149776,
+          "repair": 0.5623351446188083,
+          "triplet": 0.6482362704140979
+        },
+        "mean_loss": 0.5265882221289896,
+        "memory_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "memory_distinct": {
+          "blocks": 12,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.24249400665524085
+          ]
+        },
+        "nonlinear_loss": 0.5537722249384107,
+        "quiet_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "rate_error": {
+          "mean": null,
+          "scored": 0
+        },
+        "repair_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "repair_distinct": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "replication_loss": 0.3110415862559137,
+        "triplet_fit": {
+          "blocks": 12,
+          "count": 5,
+          "rate": 0.4166666666666667,
+          "wilson_95": [
+            0.19326031365875665,
+            0.6804886874504503
+          ]
+        },
+        "triplet_null": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "unseen_loss": 0.5430670482677523
+      },
+      "random": {
+        "brier": 0.14551508123718643,
+        "calibration_gap": 0.032342509273582176,
+        "count_error": {
+          "mean": 0,
+          "scored": 11
+        },
+        "false_signature": {
+          "blocks": 12,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.24249400665524085
+          ]
+        },
+        "identifiable": {
+          "blocks": 12,
+          "count": 11,
+          "rate": 0.9166666666666666,
+          "wilson_95": [
+            0.646120088858883,
+            0.9851349055950829
+          ]
+        },
+        "loss": {
+          "patch": 0.251307314620385,
+          "pulse": 0.5622758678380035,
+          "repair": 0.5623351446188083,
+          "triplet": 0.4124701232429361
+        },
+        "mean_loss": 0.44709711258003326,
+        "memory_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "memory_distinct": {
+          "blocks": 12,
+          "count": 5,
+          "rate": 0.4166666666666667,
+          "wilson_95": [
+            0.19326031365875665,
+            0.6804886874504503
+          ]
+        },
+        "nonlinear_loss": 0.5341568299736298,
+        "quiet_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "rate_error": {
+          "mean": 0.11636363636363638,
+          "scored": 11
+        },
+        "repair_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "repair_distinct": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "replication_loss": 0.4668691244404573,
+        "triplet_fit": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "triplet_null": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "unseen_loss": 0.4334472067481691
+      },
+      "symbolic": {
+        "brier": 0.1453531676311455,
+        "calibration_gap": 0.03111804850552662,
+        "count_error": {
+          "mean": 0,
+          "scored": 12
+        },
+        "false_signature": {
+          "blocks": 12,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.24249400665524085
+          ]
+        },
+        "identifiable": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "loss": {
+          "patch": 0.2476249623868254,
+          "pulse": 0.5620414448106629,
+          "repair": 0.5623351446188083,
+          "triplet": 0.4124701232429361
+        },
+        "mean_loss": 0.44611791876480816,
+        "memory_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "memory_distinct": {
+          "blocks": 12,
+          "count": 10,
+          "rate": 0.8333333333333334,
+          "wilson_95": [
+            0.5519691377470266,
+            0.9530348578161463
+          ]
+        },
+        "nonlinear_loss": 0.532004137255819,
+        "quiet_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "rate_error": {
+          "mean": 0.10083333333333333,
+          "scored": 12
+        },
+        "repair_abstain": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "repair_distinct": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "replication_loss": 0.5452834884444783,
+        "triplet_fit": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "triplet_null": {
+          "blocks": 12,
+          "count": 12,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7575059933447592,
+            1.0
+          ]
+        },
+        "unseen_loss": 0.4292551685910315
+      }
+    },
+    "status": "PASS",
+    "triplet_mode_loss": {
+      "BLIND_PARALLEL": 0.41249483922654906,
+      "GUIDED": 0.41247071451593553
+    }
+  }
+}

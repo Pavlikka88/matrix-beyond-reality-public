@@ -1,0 +1,1286 @@
+{
+  "blocks": [
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 30971,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2073,
+          "first_frame": 0
+        },
+        "sensor_S": 1682
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 24950,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2108,
+          "first_frame": 0
+        },
+        "sensor_S": 1825
+      },
+      "seed": 3000
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 29712,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2027,
+          "first_frame": 0
+        },
+        "sensor_S": 1555
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 23232,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2034,
+          "first_frame": 0
+        },
+        "sensor_S": 1797
+      },
+      "seed": 3001
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 32270,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2066,
+          "first_frame": 0
+        },
+        "sensor_S": 1623
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 26193,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2107,
+          "first_frame": 0
+        },
+        "sensor_S": 1747
+      },
+      "seed": 3002
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 34808,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2024,
+          "first_frame": 0
+        },
+        "sensor_S": 1776
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 23139,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2040,
+          "first_frame": 0
+        },
+        "sensor_S": 1822
+      },
+      "seed": 3003
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 28476,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2056,
+          "first_frame": 0
+        },
+        "sensor_S": 1644
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 22425,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2086,
+          "first_frame": 0
+        },
+        "sensor_S": 1838
+      },
+      "seed": 3004
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 32260,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2117,
+          "first_frame": 0
+        },
+        "sensor_S": 1614
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 23141,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2139,
+          "first_frame": 0
+        },
+        "sensor_S": 1892
+      },
+      "seed": 3005
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 29803,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2036,
+          "first_frame": 0
+        },
+        "sensor_S": 1766
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 22634,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2035,
+          "first_frame": 0
+        },
+        "sensor_S": 1755
+      },
+      "seed": 3006
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 30498,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2097,
+          "first_frame": 0
+        },
+        "sensor_S": 1793
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 23453,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2110,
+          "first_frame": 0
+        },
+        "sensor_S": 1798
+      },
+      "seed": 3007
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 37473,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 1975,
+          "first_frame": 0
+        },
+        "sensor_S": 1595
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 25445,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 1945,
+          "first_frame": 0
+        },
+        "sensor_S": 1663
+      },
+      "seed": 3008
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 31128,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2062,
+          "first_frame": 0
+        },
+        "sensor_S": 1666
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 22546,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2068,
+          "first_frame": 0
+        },
+        "sensor_S": 1786
+      },
+      "seed": 3009
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 31059,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2040,
+          "first_frame": 0
+        },
+        "sensor_S": 1791
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 21425,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2038,
+          "first_frame": 0
+        },
+        "sensor_S": 1755
+      },
+      "seed": 3010
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 35875,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2066,
+          "first_frame": 0
+        },
+        "sensor_S": 1658
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 26686,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2099,
+          "first_frame": 0
+        },
+        "sensor_S": 1763
+      },
+      "seed": 3011
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 32487,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2140,
+          "first_frame": 0
+        },
+        "sensor_S": 1789
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 22994,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2142,
+          "first_frame": 0
+        },
+        "sensor_S": 1922
+      },
+      "seed": 3012
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 35224,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2081,
+          "first_frame": 0
+        },
+        "sensor_S": 1683
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 25691,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2094,
+          "first_frame": 0
+        },
+        "sensor_S": 1794
+      },
+      "seed": 3013
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 29612,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2063,
+          "first_frame": 0
+        },
+        "sensor_S": 1721
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 22802,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2031,
+          "first_frame": 0
+        },
+        "sensor_S": 1788
+      },
+      "seed": 3014
+    },
+    {
+      "checks": {
+        "before_pulse": true,
+        "e0": true,
+        "e1": true,
+        "restart": true
+      },
+      "drive": {
+        "cells": 33104,
+        "first_frame": 9
+      },
+      "e0": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "mode": true,
+          "noisy": true,
+          "quiet": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "sensor": {
+          "cells": 2025,
+          "first_frame": 0
+        },
+        "sensor_S": 1564
+      },
+      "e1": {
+        "binary32": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "checks": {
+          "clean_repair": true,
+          "d3": true,
+          "ideal": true,
+          "memory_tail": true,
+          "mode": true,
+          "noisy": true,
+          "sensor_response": true
+        },
+        "clean_S": 0,
+        "d3": {
+          "cells": 0,
+          "first_frame": null
+        },
+        "memoryless": {
+          "cells": 27442,
+          "first_frame": 13
+        },
+        "sensor": {
+          "cells": 2052,
+          "first_frame": 0
+        },
+        "sensor_S": 1801
+      },
+      "seed": 3015
+    }
+  ],
+  "development": false,
+  "protocol": "MATRIX-BR-G1-v1",
+  "raw_sha256": "8095971d59ae69737b22b8300cb97fcb09d2df6357c5f654c9a661ccf4e2c274",
+  "revision": "edd62d923023997a0da0cb30281ac62a9adde8d0",
+  "runtime": {
+    "architecture": "amd64",
+    "byteorder": "little",
+    "implementation": "CPython",
+    "numpy": "2.5.5",
+    "python": "3.12.14",
+    "system": "Windows"
+  },
+  "scenario": {
+    "base_noise": 0.16,
+    "density": 0.55,
+    "engine_ratio": 2,
+    "false_negative": 0.03,
+    "false_positive": 0.01,
+    "gain": 0.8,
+    "host_ticks": 24,
+    "pulse_ticks": [
+      2,
+      7,
+      8,
+      15,
+      20
+    ],
+    "root_ratio": 2,
+    "schema_version": 1,
+    "seed": 20261212,
+    "size": 32,
+    "threshold": 0.42
+  },
+  "sources": {
+    "__init__.py": "a59a2d753e84c9847917650accc04d3227e262b4affb9b56dff8bde3a62e264f",
+    "checkpoint.py": "7f880cfc69d4fa05a043062e5e46ba886e7e0bffd0b63186cb704bdee3b0f1e6",
+    "detector.py": "6f9285db5b565c9bacc07aa90dd7a2549423da648611cd7ab500917d643b5bf1",
+    "engine.py": "cd9f7ff426a6714c9d27bc0aadd092fa6cbd72ca3b9aa78bb16ab8c9673dcc43",
+    "evaluation.py": "b24aa250703d2e2706ed2257390a63d3fe263c697b1acbcab789dffd511c902f",
+    "files.py": "cf5620dbc83c91676515a24de683b91ca419e8be2163cde549d6ed65cc2fce1e",
+    "g1.py": "7e1b919d22446d347cd6565ca1b8148c6f3622239a8e8ef6abeffc08146502ef",
+    "layers.py": "5921fcde1a43bb24a9edc6022ceb945dc337e8237504b872f1c93be9016cb8d3",
+    "model.py": "2b834328ddf04879991688937da9ed46fa2e2ea9da8cd5aaf659772e20c10f47",
+    "observer.py": "73131147cc127b21f1a20c111dd6327ba266653d74b23a8e8a052a477fc4f575",
+    "randomness.py": "638d20b86e40154cd0042cbd3deb78ae98682c4a33af6a5aa1d7f4c0a162587b",
+    "trace.py": "b50b92c06b25fc6a14396bc3cff0fa20c8c48de684dc761275a4efc907d2f54a"
+  },
+  "summary": {
+    "all_controls": true,
+    "blocks": 16,
+    "drive": {
+      "blocks": 16,
+      "count": 16,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8063923194655637,
+        1.0
+      ]
+    },
+    "e0": {
+      "clean_S": 0,
+      "different_blocks": {
+        "binary32": {
+          "blocks": 16,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1936076805344365
+          ]
+        },
+        "d3": {
+          "blocks": 16,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1936076805344365
+          ]
+        },
+        "memoryless": {
+          "blocks": 16,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1936076805344365
+          ]
+        },
+        "sensor": {
+          "blocks": 16,
+          "count": 16,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655637,
+            1.0
+          ]
+        }
+      },
+      "sensor_S": 26920
+    },
+    "e1": {
+      "clean_S": 0,
+      "different_blocks": {
+        "binary32": {
+          "blocks": 16,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1936076805344365
+          ]
+        },
+        "d3": {
+          "blocks": 16,
+          "count": 0,
+          "rate": 0.0,
+          "wilson_95": [
+            0.0,
+            0.1936076805344365
+          ]
+        },
+        "memoryless": {
+          "blocks": 16,
+          "count": 16,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655637,
+            1.0
+          ]
+        },
+        "sensor": {
+          "blocks": 16,
+          "count": 16,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8063923194655637,
+            1.0
+          ]
+        }
+      },
+      "sensor_S": 28746
+    },
+    "exact_restarts": 16,
+    "status": "PASS"
+  }
+}

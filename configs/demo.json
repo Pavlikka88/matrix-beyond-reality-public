@@ -1,0 +1,139 @@
+{
+  "engines": [
+    {
+      "id": "engine-01",
+      "ratio": 1,
+      "worlds": [
+        {
+          "child_rule": {
+            "density": 0.55,
+            "law": {
+              "noise": 0.08,
+              "threshold": 0.7
+            },
+            "ratio": 2,
+            "size": 12,
+            "spawn_tick": 3
+          },
+          "density": 0.55,
+          "events": [],
+          "id": "world-01",
+          "law": {
+            "noise": 0.08,
+            "threshold": 0.8
+          },
+          "match_group": "demo-paired",
+          "ratio": 1,
+          "resident_rule": null,
+          "seed": 7,
+          "size": 28
+        },
+        {
+          "child_rule": null,
+          "density": 0.55,
+          "events": [
+            {
+              "count": 4,
+              "sham": false,
+              "tick": 2
+            },
+            {
+              "count": 4,
+              "sham": false,
+              "tick": 5
+            },
+            {
+              "count": 4,
+              "sham": false,
+              "tick": 8
+            },
+            {
+              "count": 4,
+              "sham": false,
+              "tick": 11
+            }
+          ],
+          "id": "world-02",
+          "law": {
+            "noise": 0.08,
+            "threshold": 0.8
+          },
+          "match_group": "demo-paired",
+          "ratio": 1,
+          "resident_rule": null,
+          "seed": 7,
+          "size": 28
+        },
+        {
+          "child_rule": null,
+          "density": 0.55,
+          "events": [],
+          "id": "world-03",
+          "law": {
+            "noise": 0.08,
+            "threshold": 0.8
+          },
+          "match_group": "demo-paired",
+          "ratio": 1,
+          "resident_rule": {
+            "count": 4,
+            "ticks": [
+              2,
+              5,
+              8,
+              11
+            ]
+          },
+          "seed": 7,
+          "size": 28
+        },
+        {
+          "child_rule": null,
+          "density": 0.55,
+          "events": [
+            {
+              "count": 4,
+              "sham": true,
+              "tick": 2
+            },
+            {
+              "count": 4,
+              "sham": true,
+              "tick": 5
+            },
+            {
+              "count": 4,
+              "sham": true,
+              "tick": 8
+            },
+            {
+              "count": 4,
+              "sham": true,
+              "tick": 11
+            }
+          ],
+          "id": "world-04",
+          "law": {
+            "noise": 0.08,
+            "threshold": 0.8
+          },
+          "match_group": "demo-paired",
+          "ratio": 1,
+          "resident_rule": null,
+          "seed": 7,
+          "size": 28
+        }
+      ]
+    }
+  ],
+  "host_ticks": 24,
+  "limits": {
+    "max_grid_size": 128,
+    "max_live_root_worlds": 16,
+    "max_stored_array_bytes": 268435456,
+    "max_ticks": 1000,
+    "max_total_live_worlds": 32,
+    "max_world_steps": 100000
+  },
+  "schema_version": 1
+}

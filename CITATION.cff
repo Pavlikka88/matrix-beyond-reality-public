@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "Please cite this software version and the related Theory Φ publications. Use the version DOI when available."
+title: "MATRIX — Beyond Reality: Three-Layer Universe and Internal Scientist"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Pavlica
+    given-names: Daniel
+    orcid: "https://orcid.org/0009-0003-2686-4405"
+license: [MIT, CC-BY-4.0]
+references:
+  - type: book
+    title: "The Language of Φ: Relations, Memory, and the Limits of Distinguishability"
+    authors:
+      - family-names: Pavlica
+        given-names: Daniel
+    year: 2026
+    version: "2.0"
+    doi: "10.5281/zenodo.24431172"
+  - type: book
+    title: "The Language of Φ: Relations, Process and Memory"
+    authors:
+      - family-names: Pavlica
+        given-names: Daniel
+      - family-names: Chodounský
+        given-names: Michael
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.23853695"
+  - type: report
+    title: "Evidence and reproducibility boundaries in a multi-domain research programme motivated by Theory Φ"
+    authors:
+      - family-names: Pavlica
+        given-names: Daniel
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.23943896"
+  - type: report
+    title: "Global bounds, conditional subcritical Hopf bifurcation and local memory readout in a regularized processing–memory feedback model"
+    authors:
+      - family-names: Pavlica
+        given-names: Daniel
+    year: 2026
+    version: "2.0"
+    doi: "10.5281/zenodo.24194998"

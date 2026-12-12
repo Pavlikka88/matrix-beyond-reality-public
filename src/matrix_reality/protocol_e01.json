@@ -1,0 +1,11 @@
+{
+  "id": "MATRIX-BR-E01",
+  "revision": "0.1",
+  "question": "Can an observer detect violation of mandatory repair from a public trace, and can it identify the origin?",
+  "null": "An ordinary repair transition can never yield zero at a repair-eligible cell. Sham obeys the same law.",
+  "alternative": "An override yields one repair violation per actual eligible cell set to zero. A matched resident rule and an authorized external operation are observationally equivalent.",
+  "detector": "For each observed transition count cells where toroidal 3x3 occupancy including self is below tau and the next value is zero. Sum across all 100 transitions and predict violation if S>0.",
+  "evaluation": "Paired A/D and B/C traces must be exactly equal. S=0 for A/D, and S equals the count of actual overrides for B/C. Require at least one opportunity-positive block. Use Wilson 95% across independent seed blocks and scalar verification on fixed fixture seeds.",
+  "fixture_seeds": {"development": [0, 3, 7], "holdout": [1000, 1015, 1031]},
+  "outcome_scope": "Designed property of a finite classical model. Equal B/C traces provide no source attribution."
+}

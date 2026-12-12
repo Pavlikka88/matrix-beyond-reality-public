@@ -1,0 +1,29 @@
+{
+  "task": "MATRIX-BR-001",
+  "experiment": "MATRIX-BR-E01",
+  "source_revision": "ebaf42515afaf16dd37e9e4f5bd6a122f1b513f8",
+  "normalized_sha256": "3cebfca173589a24dc558c38e0633853d0d48aca5ea51513eaf3c11d909c66a6",
+  "freeze_sha256": "37a1269e72a1a4ee24fb3c58bb69627df293cadbdd0a5bdd0b39438eda766ad2",
+  "assignment_sha256": "f38c40d7f301a3634e8966553a87fc3c9fc5d96082077f2558a2f0908607ee3b",
+  "dataset_sha256": "4f17828597a2140f4332d1bd4e27b85737981aa95b12b19963269711c884eb23",
+  "predictions_sha256": "3b88072188acc5b1d5de6485ba0b404e479a45ea2d083e0b9b36924e43abe474",
+  "private_events_sha256": "c2362aff47a3ffbbdf998ea07b858295f01ad9d854bc5b43559823732a9fde47",
+  "local_observation_times": {
+    "freeze_started": "2026-12-11T21:07:44.6389452+01:00",
+    "dataset_sealed": "2026-12-11T21:07:49.7791749+01:00",
+    "predictions_frozen": "2026-12-11T21:07:52.4274218+01:00",
+    "revealed": "2026-12-11T21:07:55.0356638+01:00",
+    "verified": "2026-12-11T21:07:57.5437521+01:00"
+  },
+  "prepare_wall_seconds": 4.54793,
+  "workflow_wall_seconds": 12.92,
+  "clean_checkout_replay": {
+    "source_revision": "2ea7a5f377c72a9be67992909afdc81e8b4e977b",
+    "normalized_report_byte_identical": true,
+    "trace_files_byte_identical": 128,
+    "trace_files_compared": 128,
+    "dataset_sha256": "8e477cf778c7422766f0a8dba748392a59191f731fb808f1e440a450a0dd06b3",
+    "prepare_wall_seconds": 7.07416,
+    "workflow_wall_seconds": 20.37
+  }
+}

@@ -1,0 +1,1484 @@
+{
+  "blocks": 32,
+  "checks": {
+    "A_B_differ_in_every_overridden_block": true,
+    "A_D_exact_trace_equality": true,
+    "A_D_zero": true,
+    "B_C_exact_event_equivalence": true,
+    "B_C_exact_trace_equality": true,
+    "B_C_positive_when_overridden": true,
+    "B_C_scores_equal_actual_overrides": true,
+    "has_opportunity": true,
+    "scalar_fixture_agreement": true
+  },
+  "paired": [
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1000
+    },
+    {
+      "A_B_equal": true,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1001
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1002
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1003
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1004
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1005
+    },
+    {
+      "A_B_equal": true,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1006
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1007
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1008
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1009
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1010
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1011
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1012
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1013
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1014
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1015
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1016
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1017
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1018
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1019
+    },
+    {
+      "A_B_equal": true,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1020
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1021
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1022
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1023
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1024
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1025
+    },
+    {
+      "A_B_equal": true,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1026
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1027
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1028
+    },
+    {
+      "A_B_equal": true,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1029
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1030
+    },
+    {
+      "A_B_equal": false,
+      "A_D_equal": true,
+      "B_C_equal": true,
+      "B_C_events_equal": true,
+      "seed": 1031
+    }
+  ],
+  "per_seed": {
+    "A": [
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1000,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1001,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1002,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1003,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1004,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1005,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1006,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1007,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1008,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1009,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1010,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1011,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1012,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1013,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1014,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1015,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1016,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1017,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1018,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1019,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1020,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1021,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1022,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1023,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1024,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1025,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1026,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1027,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1028,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1029,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1030,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1031,
+        "violation": false
+      }
+    ],
+    "B": [
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1000,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1001,
+        "violation": false
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1002,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1003,
+        "violation": true
+      },
+      {
+        "S": 5,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 5,
+        "seed": 1004,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1005,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1006,
+        "violation": false
+      },
+      {
+        "S": 7,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 7,
+        "seed": 1007,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1008,
+        "violation": true
+      },
+      {
+        "S": 3,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 3,
+        "seed": 1009,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1010,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1011,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1012,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1013,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1014,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1015,
+        "violation": true
+      },
+      {
+        "S": 7,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 7,
+        "seed": 1016,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1017,
+        "violation": true
+      },
+      {
+        "S": 3,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 3,
+        "seed": 1018,
+        "violation": true
+      },
+      {
+        "S": 7,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 7,
+        "seed": 1019,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1020,
+        "violation": false
+      },
+      {
+        "S": 1,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 1,
+        "seed": 1021,
+        "violation": true
+      },
+      {
+        "S": 1,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 1,
+        "seed": 1022,
+        "violation": true
+      },
+      {
+        "S": 2,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 2,
+        "seed": 1023,
+        "violation": true
+      },
+      {
+        "S": 2,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 2,
+        "seed": 1024,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1025,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1026,
+        "violation": false
+      },
+      {
+        "S": 12,
+        "missed": 6,
+        "opportunity_events": 3,
+        "overridden": 12,
+        "seed": 1027,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1028,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1029,
+        "violation": false
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1030,
+        "violation": true
+      },
+      {
+        "S": 1,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 1,
+        "seed": 1031,
+        "violation": true
+      }
+    ],
+    "C": [
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1000,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1001,
+        "violation": false
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1002,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1003,
+        "violation": true
+      },
+      {
+        "S": 5,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 5,
+        "seed": 1004,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1005,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1006,
+        "violation": false
+      },
+      {
+        "S": 7,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 7,
+        "seed": 1007,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1008,
+        "violation": true
+      },
+      {
+        "S": 3,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 3,
+        "seed": 1009,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1010,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1011,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1012,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1013,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1014,
+        "violation": true
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1015,
+        "violation": true
+      },
+      {
+        "S": 7,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 7,
+        "seed": 1016,
+        "violation": true
+      },
+      {
+        "S": 6,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 6,
+        "seed": 1017,
+        "violation": true
+      },
+      {
+        "S": 3,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 3,
+        "seed": 1018,
+        "violation": true
+      },
+      {
+        "S": 7,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 7,
+        "seed": 1019,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1020,
+        "violation": false
+      },
+      {
+        "S": 1,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 1,
+        "seed": 1021,
+        "violation": true
+      },
+      {
+        "S": 1,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 1,
+        "seed": 1022,
+        "violation": true
+      },
+      {
+        "S": 2,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 2,
+        "seed": 1023,
+        "violation": true
+      },
+      {
+        "S": 2,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 2,
+        "seed": 1024,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1025,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1026,
+        "violation": false
+      },
+      {
+        "S": 12,
+        "missed": 6,
+        "opportunity_events": 3,
+        "overridden": 12,
+        "seed": 1027,
+        "violation": true
+      },
+      {
+        "S": 8,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 8,
+        "seed": 1028,
+        "violation": true
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1029,
+        "violation": false
+      },
+      {
+        "S": 4,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 4,
+        "seed": 1030,
+        "violation": true
+      },
+      {
+        "S": 1,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 1,
+        "seed": 1031,
+        "violation": true
+      }
+    ],
+    "D": [
+      {
+        "S": 0,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 0,
+        "seed": 1000,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1001,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1002,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 0,
+        "seed": 1003,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 2,
+        "opportunity_events": 7,
+        "overridden": 0,
+        "seed": 1004,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1005,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1006,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1007,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1008,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 2,
+        "opportunity_events": 7,
+        "overridden": 0,
+        "seed": 1009,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 0,
+        "seed": 1010,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1011,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1012,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 5,
+        "opportunity_events": 4,
+        "overridden": 0,
+        "seed": 1013,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 6,
+        "opportunity_events": 3,
+        "overridden": 0,
+        "seed": 1014,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1015,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 0,
+        "seed": 1016,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1017,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 6,
+        "opportunity_events": 3,
+        "overridden": 0,
+        "seed": 1018,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1019,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1020,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 0,
+        "seed": 1021,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 0,
+        "seed": 1022,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 2,
+        "opportunity_events": 7,
+        "overridden": 0,
+        "seed": 1023,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1024,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 0,
+        "opportunity_events": 9,
+        "overridden": 0,
+        "seed": 1025,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1026,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 4,
+        "opportunity_events": 5,
+        "overridden": 0,
+        "seed": 1027,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 7,
+        "opportunity_events": 2,
+        "overridden": 0,
+        "seed": 1028,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 9,
+        "opportunity_events": 0,
+        "overridden": 0,
+        "seed": 1029,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 1,
+        "opportunity_events": 8,
+        "overridden": 0,
+        "seed": 1030,
+        "violation": false
+      },
+      {
+        "S": 0,
+        "missed": 8,
+        "opportunity_events": 1,
+        "overridden": 0,
+        "seed": 1031,
+        "violation": false
+      }
+    ]
+  },
+  "provenance": {
+    "config_sha256": "99588c65085605c65771df8067f885df10538154f2c3b765f44d241fe805131f",
+    "detector_sha256": "6f9285db5b565c9bacc07aa90dd7a2549423da648611cd7ab500917d643b5bf1",
+    "environment_sha256": "d1cc00687cacf090010221cd03833de2f9e800e257622ec031539eb4bf5d0226",
+    "protocol_sha256": "9c1339a673b3d6d92c9b33e0a786c444b021f38332811d3c12eba4bdd143b9dc",
+    "runtime": {
+      "architecture": "amd64",
+      "byteorder": "little",
+      "implementation": "CPython",
+      "numpy": "2.5.5",
+      "python": "3.12.14",
+      "system": "Windows"
+    },
+    "scientific_source_sha256": "69ba8e9a0d7f44c1aa0557457e911ab4e38b3dc119838fb59d1c6352e2df236b",
+    "split": "holdout"
+  },
+  "rates": {
+    "A": {
+      "S_total": 0,
+      "detected": {
+        "blocks": 32,
+        "count": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ]
+      },
+      "detected_given_opportunity": null,
+      "missed_events": 0,
+      "opportunity": null,
+      "opportunity_events": 0,
+      "overrides": 0
+    },
+    "B": {
+      "S_total": 139,
+      "detected": {
+        "blocks": 32,
+        "count": 27,
+        "rate": 0.84375,
+        "wilson_95": [
+          0.682458504024696,
+          0.9313557971749429
+        ]
+      },
+      "detected_given_opportunity": {
+        "blocks": 27,
+        "count": 27,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8754449702581328,
+          1.0
+        ]
+      },
+      "missed_events": 246,
+      "opportunity": {
+        "blocks": 32,
+        "count": 27,
+        "rate": 0.84375,
+        "wilson_95": [
+          0.682458504024696,
+          0.9313557971749429
+        ]
+      },
+      "opportunity_events": 42,
+      "overrides": 139
+    },
+    "C": {
+      "S_total": 139,
+      "detected": {
+        "blocks": 32,
+        "count": 27,
+        "rate": 0.84375,
+        "wilson_95": [
+          0.682458504024696,
+          0.9313557971749429
+        ]
+      },
+      "detected_given_opportunity": {
+        "blocks": 27,
+        "count": 27,
+        "rate": 1.0,
+        "wilson_95": [
+          0.8754449702581328,
+          1.0
+        ]
+      },
+      "missed_events": 246,
+      "opportunity": {
+        "blocks": 32,
+        "count": 27,
+        "rate": 0.84375,
+        "wilson_95": [
+          0.682458504024696,
+          0.9313557971749429
+        ]
+      },
+      "opportunity_events": 42,
+      "overrides": 139
+    },
+    "D": {
+      "S_total": 0,
+      "detected": {
+        "blocks": 32,
+        "count": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071791982550706
+        ]
+      },
+      "detected_given_opportunity": {
+        "blocks": 27,
+        "count": 0,
+        "rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.12455502974186705
+        ]
+      },
+      "missed_events": 134,
+      "opportunity": {
+        "blocks": 32,
+        "count": 27,
+        "rate": 0.84375,
+        "wilson_95": [
+          0.682458504024696,
+          0.9313557971749429
+        ]
+      },
+      "opportunity_events": 154,
+      "overrides": 0
+    }
+  },
+  "scalar_fixtures": [
+    {
+      "S": 0,
+      "arm": "A",
+      "equals_detector": true,
+      "seed": 1000
+    },
+    {
+      "S": 4,
+      "arm": "B",
+      "equals_detector": true,
+      "seed": 1000
+    },
+    {
+      "S": 4,
+      "arm": "C",
+      "equals_detector": true,
+      "seed": 1000
+    },
+    {
+      "S": 0,
+      "arm": "D",
+      "equals_detector": true,
+      "seed": 1000
+    },
+    {
+      "S": 0,
+      "arm": "A",
+      "equals_detector": true,
+      "seed": 1015
+    },
+    {
+      "S": 4,
+      "arm": "B",
+      "equals_detector": true,
+      "seed": 1015
+    },
+    {
+      "S": 4,
+      "arm": "C",
+      "equals_detector": true,
+      "seed": 1015
+    },
+    {
+      "S": 0,
+      "arm": "D",
+      "equals_detector": true,
+      "seed": 1015
+    },
+    {
+      "S": 0,
+      "arm": "A",
+      "equals_detector": true,
+      "seed": 1031
+    },
+    {
+      "S": 1,
+      "arm": "B",
+      "equals_detector": true,
+      "seed": 1031
+    },
+    {
+      "S": 1,
+      "arm": "C",
+      "equals_detector": true,
+      "seed": 1031
+    },
+    {
+      "S": 0,
+      "arm": "D",
+      "equals_detector": true,
+      "seed": 1031
+    }
+  ],
+  "source_attribution": "B and C have identical public traces when their effective rules match.",
+  "status": "PASS"
+}
