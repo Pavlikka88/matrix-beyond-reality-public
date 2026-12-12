@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite this software version and the related Theory Φ publications. Use the version DOI when available."
+message: "Please cite the software DOI for version 0.1.0 and the accompanying preprint for the study."
 title: "MATRIX — Beyond Reality: Three-Layer Universe and Internal Scientist"
 type: software
+doi: "10.5281/zenodo.25135054"
+date-released: 2026-12-12
 version: 0.1.0
 authors:
   - family-names: Pavlica
@@ -9,6 +11,14 @@ authors:
     orcid: "https://orcid.org/0009-0003-2686-4405"
 license: [MIT, CC-BY-4.0]
 references:
+  - type: generic
+    title: "MATRIX — Beyond Reality: A Three-Layer Computational Universe and an Autonomous Internal Investigator Inspired by Theory Φ"
+    authors:
+      - family-names: Pavlica
+        given-names: Daniel
+        orcid: "https://orcid.org/0009-0003-2686-4405"
+    year: 2026
+    doi: "10.5281/zenodo.25135096"
   - type: book
     title: "The Language of Φ: Relations, Memory, and the Limits of Distinguishability"
     authors:

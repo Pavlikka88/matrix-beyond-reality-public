@@ -23,7 +23,11 @@ To watch an investigation, select **R0 scientist**, **Administrator**, **New sci
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) for version 0.1.0 and cite the version-specific software DOI once assigned. The following publications provide the conceptual background.
+Cite the [archived software, version 0.1.0](https://doi.org/10.5281/zenodo.25135054) for the code and protocols. See [CITATION.cff](CITATION.cff) for machine-readable metadata.
+
+For the methods, results and limitations, cite Pavlica, D. (2026). *MATRIX — Beyond Reality: A Three-Layer Computational Universe and an Autonomous Internal Investigator Inspired by Theory Φ* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.25135096
+
+The following publications provide the conceptual background.
 
 - Pavlica, D. (2026). The Language of Φ: Relations, Memory, and the Limits of Distinguishability. 2.0. Zenodo. https://doi.org/10.5281/zenodo.24431172
 - Pavlica, D., & Chodounský, M. (2026). The Language of Φ: Relations, Process and Memory. 1.0. Zenodo. https://doi.org/10.5281/zenodo.23853695
