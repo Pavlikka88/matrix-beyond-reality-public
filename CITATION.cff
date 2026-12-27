@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-message: "Please cite this edition by its own Zenodo version DOI when available. For the software series, use the concept DOI below."
+message: "Please cite version 2.0.0 by its own DOI. The concept DOI below covers the software series."
 title: "MATRIX — Beyond Reality: Relational Dynamics, Memory and the Interactive Φ Laboratory"
 type: software
+doi: "10.5281/zenodo.25699904"
+date-released: 2026-12-27
 version: "2.0.0"
 repository-code: "https://github.com/Pavlikka88/matrix-beyond-reality-public"
 identifiers:

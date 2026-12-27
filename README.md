@@ -1,6 +1,6 @@
 # MATRIX — Beyond Reality
 
-**Edition 2.0.0** · [Open the lab](https://matrix-omega-a.slopedgate6.chatgpt.site/?lang=en) · [Česky](lab/README.cs.md) · [Equations](lab/MODEL.md) · [Reproduce the results](REPRODUCIBILITY.md)
+**Edition 2.0.0** · [Zenodo · DOI 10.5281/zenodo.25699904](https://doi.org/10.5281/zenodo.25699904) · [Open the lab](https://matrix-omega-a.slopedgate6.chatgpt.site/?lang=en) · [Česky](lab/README.cs.md) · [Equations](lab/MODEL.md) · [Reproduce the results](REPRODUCIBILITY.md)
 
 Can changing one bit alter the future of a network? In the [reference example](https://matrix-omega-a.slopedgate6.chatgpt.site/?experiment=bit&node=11&lang=en) the two copies produce identical new bits for three steps. At step four they diverge. Over 48 steps they differ in 583 of 1,152 node comparisons. Try changing the diagnostic values alone. All 1,152 outputs stay equal.
 
@@ -67,7 +67,11 @@ To watch an investigation, select **R0 scientist**, **Administrator**, **New sci
 
 ## Citation
 
-For this edition cite Daniel Pavlica, *MATRIX — Beyond Reality: Relational Dynamics, Memory and the Interactive Φ Laboratory*, version 2.0.0, with its version-specific DOI once assigned. [All software versions](https://doi.org/10.5281/zenodo.25135053) share a concept DOI. See [CITATION.cff](CITATION.cff), [licence scope](LICENSES.md) and the [change history](CHANGELOG.md).
+Pavlica, D. (2026). *MATRIX — Beyond Reality: Relational Dynamics, Memory and the Interactive Φ Laboratory* (Version 2.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25699904
+
+[GitHub release](https://github.com/Pavlikka88/matrix-beyond-reality-public/releases/tag/v2.0.0) · [Archived source ZIP](https://zenodo.org/records/25699904/files/Pavlikka88/matrix-beyond-reality-public-v2.0.0.zip?download=1)
+
+[All software versions](https://doi.org/10.5281/zenodo.25135053) share a concept DOI. See [CITATION.cff](CITATION.cff), [licence scope](LICENSES.md) and the [change history](CHANGELOG.md).
 
 The [first software edition](https://doi.org/10.5281/zenodo.25135054) covers version 0.1.0. Its [companion preprint](https://doi.org/10.5281/zenodo.25135096) describes that earlier study. It predates the interactive Φ laboratory.
 
