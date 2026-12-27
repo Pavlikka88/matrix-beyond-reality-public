@@ -4,6 +4,18 @@
 
 Start with one question. If two identical networks receive exactly the same random inputs, how long does it take a single changed bit to affect their next outputs?
 
+## Use MATRIX in ChatGPT
+
+If your account has access to the private **MATRIX Φ** plugin, open [Plugins](https://chatgpt.com/plugins), connect MATRIX Φ if needed, then select it with `@` in a chat. Try either prompt.
+
+> `@MATRIX Φ` Flip the bit at node 11 and compare the result with a change to the diagnostics alone. When do the copies first differ?
+
+> `@MATRIX Φ` Help me compare two configurations of the same model. Keep the model version fixed and change one setting.
+
+The first prompt runs a fixed replay directly in chat. The second gives you a link to the [configuration benchmark](https://matrix-omega-a.slopedgate6.chatgpt.site/benchmark?lang=en&mode=configs). Keep that tab open. Copy its single prompt into a fresh chat for each contestant, with no plugin or tools enabled. Paste the replies back into the original tab and score them together.
+
+**Without plugin access**, open the [public benchmark](https://matrix-omega-a.slopedgate6.chatgpt.site/benchmark?lang=en&mode=models) or [hypothesis lab](https://matrix-omega-a.slopedgate6.chatgpt.site/experiments?lang=en) directly. After scoring, review the exported JSON for private notes, then attach it to a new chat. Ask “Which result supports my prediction, and what remains uncertain?”
+
 ## Replay the release
 
 Use Node.js 24. From this directory, the following commands work offline with no installed packages.

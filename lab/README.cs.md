@@ -4,6 +4,18 @@ Může minulost vztahů ovlivnit, co se stane dál? V této simulaci ano. Uzel s
 
 Tuto zpětnou vazbu jsme do programu vložili. Měřit můžeme, co způsobí, jak silný je její účinek a kdy zmizí. Zda obdobný mechanismus popisuje fyzický svět, zůstává otevřené.
 
+## MATRIX v chatu
+
+Plugin **MATRIX Φ** je zatím soukromý. Pokud k němu máš přístup, otevři [Pluginy](https://chatgpt.com/plugins), případně připoj MATRIX Φ a v chatu ho vyber přes `@`. Vyzkoušej třeba jednu z těchto zpráv.
+
+> `@MATRIX Φ` Otoč bit uzlu 11 a porovnej výsledek s kontrolou, ve které změníš jen diagnostiku. Kdy se kopie poprvé rozejdou?
+
+> `@MATRIX Φ` Připrav mi benchmark dvou modelů se stejným nastavením.
+
+První pokus proběhne přímo v chatu. U druhého dostaneš odkaz na [benchmark](https://matrix-omega-a.slopedgate6.chatgpt.site/benchmark?lang=cs&mode=models). Nech jeho kartu otevřenou. Každému modelu pošli stejné zadání v samostatném čistém chatu bez pluginu a nástrojů. Odpovědi vlož zpět do původní karty a společně je vyhodnoť.
+
+**Bez pluginu** můžeš rovnou otevřít [veřejnou laboratoř](https://matrix-omega-a.slopedgate6.chatgpt.site/?lang=cs) nebo benchmark. Po vyhodnocení benchmarku či série pokusů si stáhni JSON, zkontroluj soukromé poznámky a přilož ho do nového chatu. Zkus se zeptat „Které výsledky podporují moji předpověď a co zůstává nejisté?“
+
 ## Otoč jeden bit
 
 1. Otevři [pokus s uzlem 11](https://matrix-omega-a.slopedgate6.chatgpt.site/?lang=cs&experiment=bit&node=11). V obou kopiích probíhají stejné náhodné tahy. V kopii B změníš poslední bit jediného uzlu.

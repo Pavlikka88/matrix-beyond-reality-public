@@ -4,6 +4,12 @@
 
 Can changing one bit alter the future of a network? In the [reference example](https://matrix-omega-a.slopedgate6.chatgpt.site/?experiment=bit&node=11&lang=en) the two copies produce identical new bits for three steps. At step four they diverge. Over 48 steps they differ in 583 of 1,152 node comparisons. Try changing the diagnostic values alone. All 1,152 outputs stay equal.
 
+## MATRIX Φ in ChatGPT
+
+The `@MATRIX Φ` plugin is currently private. If you have access, select it in ChatGPT to replay a network experiment, ask about the rules or set up an AI benchmark. Try `@MATRIX Φ Flip the bit at node 11. When do the two copies first differ?`
+
+Anyone can use the [public lab](https://matrix-omega-a.slopedgate6.chatgpt.site/?lang=en) and [AI benchmark](https://matrix-omega-a.slopedgate6.chatgpt.site/benchmark?lang=en) without the plugin. The benchmark scores replies in the browser. You can bring the exported JSON into a chat for interpretation. [Chat examples](lab/README.md#use-matrix-in-chatgpt) · [Český návod](lab/README.cs.md#matrix-v-chatu)
+
 ## How MATRIX Φ works
 
 The current laboratory implements a proposed connection between relationships, prediction and memory. Each of 24 nodes carries 48 bits of history. Shared information shapes the choice of neighbour. The network’s memory affects how often a node copies that neighbour. The resulting bits change the next measurements.
