@@ -1,0 +1,95 @@
+.phiBench main{width:min(92%,1160px);margin:0 auto;line-height:1.55;overflow-wrap:anywhere}
+.btTop,.btTools,.btActions,.btSeal,.btStats,.btChart figcaption,.btAxis{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.btTop{margin:clamp(28px,3vw,45px) 0 18px}
+.btTop>div:first-child{max-width:640px}
+.btKicker,.btCode{font:500 .875rem/1.5 var(--mono);letter-spacing:.045em;color:var(--mint)}
+.phiBench h1{font-size:clamp(2.5rem,5vw,4.1rem);margin:10px 0 14px;letter-spacing:-.05em;line-height:1.06;font-weight:550}
+.phiBench h1 em{color:var(--mint);font-weight:500}
+.phiBench main p{color:#c3d3e2;margin:12px 0 16px}
+.phiBench .btTop p{max-width:59ch;margin:0;font-size:clamp(1rem,1.35vw,1.13rem)}
+.btStats{gap:0;flex-shrink:0;color:var(--soft)}
+.btStats div{display:grid;text-align:center;padding:0 clamp(12px,2.1vw,30px);border-left:1px solid var(--hair)}
+.btStats b{font-size:2rem;color:#effaf8;line-height:1.3;font-weight:500}
+.btTools{border-top:1px solid var(--hair);margin:24px 0 16px;padding-top:12px;color:#c9dce6;gap:20px;flex-wrap:wrap}
+.btCode{margin-right:auto;letter-spacing:.035em}
+.btTools button,.btGrid button{min-height:42px;font-size:.94rem}
+.btGrid{display:grid;grid-template-columns:34% minmax(0,1fr);align-items:start;gap:22px}
+.btResults{grid-template-columns:minmax(0,1fr) 34%;scroll-margin-top:16px}
+.btGrid>aside,.btGrid>section{min-width:0;background:#0d1828;border:1px solid #2b3c52;border-radius:20px;padding:clamp(16px,2.2vw,28px)}
+.btGrid>aside{background:linear-gradient(140deg,#102c34,#0b1524 80%)}
+.btGrid h2{color:#f7fdff;font-weight:550;font-size:clamp(1.22rem,1.8vw,1.5rem);letter-spacing:-.02em;line-height:1.23;margin:0 0 12px}
+form.btGrid h2{display:flex;align-items:center;gap:12px}
+.btGrid h2 span{display:inline-grid;place-items:center;flex-shrink:0;width:1.85rem;height:1.85rem;background:#173c3f;color:var(--mint);border:1px solid #477773;border-radius:50%;font:600 .94rem var(--mono)}
+.btGrid .btSplit{border-top:1px solid #354c58;padding-top:22px;margin-top:24px}
+.btResults .btKicker+h2{margin-top:14px}
+.btActions,.btSeal,.btChart figcaption{flex-wrap:wrap}
+.btGrid .btPrimary{padding:10px 17px;border-radius:10px;min-height:48px;color:#052320;background:var(--mint);font-weight:650;font-size:1rem}
+.btGrid .btPrimary:hover:enabled{color:#062821;background:#c4ffee}
+.btGrid .btPrimary:disabled{background:#2b404c;color:#b1c5d6;opacity:1}
+.btGrid aside .btPrimary{width:100%;margin-bottom:20px}
+.btGrid details{border-top:1px solid #314353;padding:14px 0;color:#d9e8ed}
+.btGrid summary{cursor:pointer;font-size:1rem}
+.phiBench .btGrid .btSmall,.phiBench footer{font-size:.92rem;color:var(--soft);line-height:1.6}
+.phiBench .btSmall:last-child{margin-bottom:0}
+.btSmall svg{display:inline;vertical-align:-2px;margin-right:8px;color:var(--mint);width:16px;height:16px}
+.btSwitch,.btRows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.btSwitch{padding:4px;gap:4px;border:1px solid #344655;border-radius:11px;background:#060e19;margin:18px 0 12px}
+.btSwitch button{padding:5px;border-radius:8px}
+.btSwitch button[aria-pressed=true]{background:#183c42;color:var(--mint);font-weight:600}
+.btRows fieldset{margin:0;min-width:0;border:1px solid #355168;border-radius:12px;padding:10px 14px 14px}
+.btRows legend{background:#1b3c44;color:var(--mint);font:600 .94rem var(--mono);border-radius:6px;padding:6px 10px}
+.btRows fieldset:nth-child(n+3) legend{background:#233555;color:#bcceff}
+.btGrid label{display:block;color:#d6e5f4;font-size:.94rem;font-weight:500}
+.btGrid label+label{margin-top:13px}
+.btGrid input,.btGrid textarea{font-weight:400;font-family:inherit;font-size:1rem;line-height:1.45;display:block;width:100%;margin-top:6px;padding:11px 12px;color:#e8f4ff;background:#070f1c;border:1px solid #40576b;border-radius:9px}
+.btGrid textarea{font-family:var(--mono);resize:vertical;font-size:.875rem}
+.btGrid textarea[aria-invalid=true]{border-color:#dc9a6f}
+.btGrid input:focus,.btGrid textarea:focus,.btScroll:focus-visible{outline:2px solid #87dcca}
+.btGrid ::placeholder{color:#91a5bd;opacity:1}
+.btOk,.phiBench main .btError,.btGrid .btError{font-size:.92rem;margin-top:8px;color:var(--mint)}
+.phiBench main .btError,.btGrid .btError,.phiBench main .btAlert{color:#ffc792}
+.btVerified{display:flex;align-items:center;gap:10px;font-size:.94rem;color:var(--mint);margin-bottom:18px}
+.btVerified svg{height:20px;width:20px;flex-shrink:0}
+.btActions{color:var(--mint);margin:12px 0 18px}
+.btSeal{border-top:1px solid var(--hair);padding-top:18px;color:var(--soft);font-size:.94rem}
+.btChart{margin:24px 0}
+.btChart figcaption{font-size:1.14rem;font-weight:600;gap:4px}
+.btChart figcaption span,.btDiff,.btAxis{color:var(--soft);font-size:.92rem;font-weight:400}
+.btDiff{display:flex;gap:14px 32px;flex-wrap:wrap;padding:16px;background:#142633;border-radius:12px}
+.btDiff b{display:block;color:#f0f9ff;margin-top:4px;font:500 1rem/1.5 var(--mono)}
+.btChart>div>div:first-child{display:flex;justify-content:space-between;gap:12px;margin:17px 0 6px}
+.btChart b{font:600 .97rem var(--mono)}
+.btTrack{height:9px;border-radius:9px;background:#203044}
+.btTrack div{background:var(--mint);height:100%;border-radius:9px}
+.btOther .btTrack div{background:#a6bafa}
+.btRef{color:#bfcedd}
+.btRef .btTrack div{background:#92a7c7}
+.btAxis{margin-top:6px;font:400 .875rem var(--mono)}
+.btScroll{overflow:auto}
+.btGrid table{width:100%;white-space:nowrap;font-size:.9rem}
+.btGrid td,.btGrid th{padding:8px;text-align:left;border-bottom:1px solid var(--hair)}
+.btResults section .btPrimary{margin-top:12px}
+.phiBench footer{margin:28px 0 36px}
+@media(max-width:940px){
+ .btTop{align-items:flex-start;flex-direction:column;margin:26px 0 22px;gap:22px}
+ .btStats{width:100%;justify-content:space-around}
+ .btStats div{flex:1}
+ .btStats div:first-child{border:0}
+ .btStats b{font-size:1.65rem}
+ .btGrid{grid-template-columns:minmax(0,1fr)}
+ .btTop>div:first-child{max-width:760px}
+}
+@media(max-width:590px){
+ .btRows{grid-template-columns:100%}
+ .btGrid .btPrimary{width:100%}
+ .btTools{gap:4px 12px;margin:16px 0 12px}
+ .btTools button{font-size:.875rem;gap:6px}
+ .btTools button svg{width:16px;height:16px}
+ .btCode{flex-basis:100%}
+ .btGrid{gap:16px}
+ .btGrid h2{font-size:1.32rem}
+ .btStats div{padding:0 6px;font-size:.94rem}
+ .btSwitch button{line-height:1.25}
+ .btGrid textarea{font-size:1rem}
+ .btDiff b{font-size:.92rem}
+}

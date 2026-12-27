@@ -1,0 +1,3 @@
+import { sqliteTable, text, integer } from "drizzle-orm/sqlite-core";
+export const universe = sqliteTable('universe', { id: integer('id').primaryKey(), rev: integer('rev').notNull(), body: text('body').notNull() })
+export const timeline = sqliteTable('timeline', { rev: integer('rev').primaryKey(), kind:text('kind').notNull(), t:integer('t').notNull(), utc:integer('utc').notNull(), body:text('body').notNull() })

@@ -11,3 +11,5 @@ runs/
 *.npz
 *.pem
 *.key
+node_modules/
+.vite/

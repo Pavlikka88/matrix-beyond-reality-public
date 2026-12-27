@@ -1,0 +1,39 @@
+name: Publish MATRIX Φ v2.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['RELEASE.md']
+
+permissions: {}
+
+# One transition from the verified first-edition head. No future branch,
+# pull request, edit to release notes or tag push can activate this job.
+jobs:
+  publish-v2:
+    if: >-
+      github.repository == 'Pavlikka88/matrix-beyond-reality-public' &&
+      github.event.before == '053ca935a2f7217109291c7007a13ba2a6f53653' &&
+      github.event.head_commit.message == 'Release MATRIX Φ v2.0.0 with the interactive laboratory and reproducible controls'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Check release identity and publish the tested commit
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq .commit.sha)" = "$GITHUB_SHA"
+          for file in RELEASE.md lab/source-manifest.json .zenodo.json
+          do
+            gh api "repos/$GITHUB_REPOSITORY/contents/$file?ref=$GITHUB_SHA" --jq .content | base64 -d > "$(basename "$file")"
+          done
+          echo "7c72a6d56f01861acb5c977eb109e9f3f05ce581049e90ba579ab1df5bedcd67  RELEASE.md" | sha256sum -c
+          echo "1933ca35cb155d07cb37eb86ce4c6db7f1c16c0cc5f1d7daa0e0bd0fa26f8ddd  source-manifest.json" | sha256sum -c
+          jq -e '.version == "2.0.0" and .upload_type == "software"' .zenodo.json
+          test "$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)" = v0.1.0
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/matching-refs/tags/v2.0.0" --jq length)" = 0
+          gh release create v2.0.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "MATRIX — Beyond Reality v2.0.0 · MATRIX Φ" --notes-file RELEASE.md --latest

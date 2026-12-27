@@ -1,0 +1,138 @@
+{
+  "network": {
+    "engine": "Ω-A / 1.0.0",
+    "seed": 423001,
+    "nodes": 24,
+    "historyBitsPerNode": 48,
+    "imposedFamilies": 4,
+    "membersPerFamily": 6,
+    "componentsAtCut0_10": {
+      "t0": 1,
+      "t48": 4
+    },
+    "t48": {
+      "phi": 0.04147195339537536,
+      "memory": 0.00020593830769781836,
+      "depth": 1.0416666666666667
+    },
+    "catalogEntries": 14,
+    "descriptiveLevelLabels": 13
+  },
+  "fixedReplay": {
+    "warmup": 48,
+    "steps": 48,
+    "results": {
+      "bit": {
+        "node": 11,
+        "firstDifference": 4,
+        "differentBits": 583,
+        "comparedBits": 1152
+      },
+      "memory": {
+        "node": null,
+        "firstDifference": 5,
+        "differentBits": 407,
+        "comparedBits": 1152
+      },
+      "noise": {
+        "node": null,
+        "firstDifference": 1,
+        "differentBits": 593,
+        "comparedBits": 1152
+      },
+      "sigma": {
+        "node": null,
+        "firstDifference": null,
+        "differentBits": 0,
+        "comparedBits": 1152
+      }
+    }
+  },
+  "H1": {
+    "warmup": 12,
+    "pairs": 16,
+    "steps": 24,
+    "firstSeed": 423001,
+    "bitNode": 11,
+    "results": {
+      "bit": {
+        "metric": "percent",
+        "direction": "gt",
+        "threshold": 10,
+        "differentBits": 1928,
+        "comparedBits": 9216,
+        "mean": 20.920138888888886,
+        "ci95": [
+          15.19332739892252,
+          26.64695037885525
+        ],
+        "decision": "supported",
+        "controlPassed": null
+      },
+      "memory": {
+        "metric": "meanPhiBMinusA",
+        "direction": "lt",
+        "threshold": 0,
+        "differentBits": 1013,
+        "comparedBits": 9216,
+        "mean": 0.00019597917809673705,
+        "ci95": [
+          -0.0009080787113775425,
+          0.0013000370675710165
+        ],
+        "decision": "uncertain",
+        "controlPassed": null
+      },
+      "noise": {
+        "metric": "percent",
+        "direction": "gt",
+        "threshold": 40,
+        "differentBits": 4585,
+        "comparedBits": 9216,
+        "mean": 49.75043402777778,
+        "ci95": [
+          49.15858759662099,
+          50.34228045893457
+        ],
+        "decision": "supported",
+        "controlPassed": null
+      },
+      "sigma": {
+        "metric": "percent",
+        "direction": "lt",
+        "threshold": 1,
+        "differentBits": 0,
+        "comparedBits": 9216,
+        "mean": 0,
+        "ci95": null,
+        "decision": "uncertain",
+        "controlPassed": true
+      }
+    },
+    "scope": "Exploratory simulation only"
+  },
+  "syntheticChecks": {
+    "benchmark": {
+      "protocol": "MATRIX Φ · P1.0",
+      "modelsQueried": 0,
+      "cases": 12,
+      "changes": 11,
+      "brierForConstants": [
+        [
+          0,
+          0.22916666666666666
+        ],
+        [
+          0.5,
+          0.25
+        ]
+      ],
+      "decision": "tie"
+    },
+    "pairedExample": {
+      "pairs": 12,
+      "nonTies": 11,
+      "twoSidedP": 0.01171875
+    }
+  }
+}

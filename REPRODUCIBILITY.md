@@ -1,4 +1,8 @@
-# Reproduction guide for 0.1.0
+# Reproduction guide for edition 2.0.0
+
+For MATRIX Φ, see the [laboratory procedure](lab/README.md), [mathematical definitions](lab/MODEL.md) and [source record](lab/PROVENANCE.md). From the repository root, run `node lab/scripts/reproduce.mjs` with Node.js 24 to regenerate the reference checks. The public website may change after archiving.
+
+## Verify the distribution
 
 Start in a newly extracted software directory. The supplied SHA256SUMS.txt lists every distribution file except itself. Check it before installation with `sha256sum -c SHA256SUMS.txt` where available. For PowerShell use the following check.
 
@@ -9,9 +13,11 @@ Get-Content SHA256SUMS.txt | ForEach-Object {
 }
 ```
 
+## Original three-layer simulator · Python package 0.1.0
+
 Install uv and use a local writable directory. Network access is needed to fetch missing packages. Use new paths for every output. The revision argument below identifies the exported baseline and is supplied as a label. The software does not require Git.
 
-## Install and test
+### Install and test
 
 ```sh
 uv sync --locked --extra dashboard

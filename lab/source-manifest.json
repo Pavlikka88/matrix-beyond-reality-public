@@ -1,0 +1,256 @@
+{
+  "siteRelease": 4,
+  "revision": "cd133aa075bf977b28dc2e82031a4a4e5b933176",
+  "files": [
+    {
+      "path": "app/api/omega/route.ts",
+      "status": "identical",
+      "sha256": "dc1a16fa48211a3d45b292136e3d93954a87770f47e6f3b8fa88148d3383f595"
+    },
+    {
+      "path": "app/benchmark/bench.css",
+      "status": "identical",
+      "sha256": "42cc9847045677141df3a2e252fcef5a18acd24d0a2423152a341fdd1fe250d5"
+    },
+    {
+      "path": "app/benchmark/bench.jsx",
+      "status": "identical",
+      "sha256": "003f45da25b30b7c8fe254b3ecfcc921368d905ea11bab2b3a99724a3ea0ba7d"
+    },
+    {
+      "path": "app/benchmark/page.tsx",
+      "status": "identical",
+      "sha256": "1f7e22ac8d057f7b5d25361fbc08615b9db5ca0dab8394749946ccfd501fa76d"
+    },
+    {
+      "path": "app/chatgpt-auth.ts",
+      "status": "identical",
+      "sha256": "4265a2e7c2dcb3a6f4b7026f762bf5b6e4caec76cc13c0a45987ee9a9f2e42cc"
+    },
+    {
+      "path": "app/constellation.jsx",
+      "status": "identical",
+      "sha256": "9a41f25a6ada468e12a6c4ca69e3a20dda9cf68e571cf80a31e672df649261cb"
+    },
+    {
+      "path": "app/experiments/experiments.jsx",
+      "status": "identical",
+      "sha256": "8fe5cf39263cde444e95b57f10c91168793b2d5311b634a87ec171874b6f4960"
+    },
+    {
+      "path": "app/experiments/page.tsx",
+      "status": "identical",
+      "sha256": "a8dbcaec52783330c58607bc3703caebd544de19a7aab20d402a54021297ef63"
+    },
+    {
+      "path": "app/experiments/paired.css",
+      "status": "identical",
+      "sha256": "813fb711a9291abb56f9df648522dedc66723e9f1892f411261b32db25be0cec"
+    },
+    {
+      "path": "app/experiments/paired.jsx",
+      "status": "identical",
+      "sha256": "15e1a85e8a67af8d9f8ee9433b92456c22b14521a9c55cb1c89bdf1df672fca7"
+    },
+    {
+      "path": "app/experiments/series.jsx",
+      "status": "identical",
+      "sha256": "503c4e5213f5b6fd1d9ed9d585db92cec447331588e8cb18f2f8a77d3fa78495"
+    },
+    {
+      "path": "app/experiments/trace.jsx",
+      "status": "identical",
+      "sha256": "f3cae31d61f0599bbae370f8d9dbb423d4765887b528aef213bce918d7b42cab"
+    },
+    {
+      "path": "app/experiments/trials.css",
+      "status": "identical",
+      "sha256": "90977ea9c70ffec35c2baf893819f7d80ec8237a54a7fb56330ec39a9a24e190"
+    },
+    {
+      "path": "app/globals.css",
+      "status": "identical",
+      "sha256": "d1673b38c5ff31d2342e32419ae0d347680e6806ae7dcc3dcced8b45f853047b"
+    },
+    {
+      "path": "app/interface.jsx",
+      "status": "identical",
+      "sha256": "4b2f30c36a58201c165556e1d1df4cb7a47a32df9c7321cd8309392bbeb7badc"
+    },
+    {
+      "path": "app/lab-nav.css",
+      "status": "identical",
+      "sha256": "016dfe15cd64c2c99bc57a3fcf48e1c96b106f005b173ac96c1704468fa22a9b"
+    },
+    {
+      "path": "app/lab-nav.jsx",
+      "status": "identical",
+      "sha256": "f3f4d337b6a526b25edb80222454f1790b981cf68397995c968969bd81fe45df"
+    },
+    {
+      "path": "app/layout.tsx",
+      "status": "identical",
+      "sha256": "9983f14a20bfb22fd55cbf824dd36f61502848f76df59d32086f8a9fb9a8f07a"
+    },
+    {
+      "path": "app/map.jsx",
+      "status": "identical",
+      "sha256": "c7cebd31c5641e6656e2ab33811dd32dc160bc3c49f8e377e350206a2860c8b1"
+    },
+    {
+      "path": "app/mcp/route.ts",
+      "status": "identical",
+      "sha256": "b9a197873be89a87b07a1cc0ad4975768102a9daad9300a9912a599040fe975d"
+    },
+    {
+      "path": "app/observatory/page.tsx",
+      "status": "identical",
+      "sha256": "330dc4729d35e1307ee9f92aa2aca62b15609d3ee6a85e923736455422c53fed"
+    },
+    {
+      "path": "app/page.tsx",
+      "status": "identical",
+      "sha256": "a6f216207da9b0c805976679d3a1cbacb9746a43083e3c82746579420e010c39"
+    },
+    {
+      "path": "app/panels.jsx",
+      "status": "source_links_removed",
+      "sha256": "75bf9befee77911079bdcaf1f264aee12c05821d4b753d701a3e072823ca2188"
+    },
+    {
+      "path": "app/playground.css",
+      "status": "identical",
+      "sha256": "3cc582a84e072bc2b283aa98bf3a8a16d95c97830237456103344f96fbade635"
+    },
+    {
+      "path": "app/playground.jsx",
+      "status": "identical",
+      "sha256": "d9d2eb28868fee24be88a1b352b145abf24d148a941badd2416495007331e7c4"
+    },
+    {
+      "path": "db/schema.ts",
+      "status": "identical",
+      "sha256": "638ed8131b53a43090051df787d229204a3a5657db216ac550b5423a16acf466"
+    },
+    {
+      "path": "drizzle/0000_tense_valkyrie.sql",
+      "status": "identical",
+      "sha256": "ae824d94c5d15805f0dd6f102e5bee9c331c1e7e25f2d52619116a9672fa1cec"
+    },
+    {
+      "path": "lib/access.ts",
+      "status": "identical",
+      "sha256": "b51c2b43dea697ebe449124d47c3b55dc069b40a8edd54cd6ad3f20dbb5783f1"
+    },
+    {
+      "path": "lib/benchmark-import.mjs",
+      "status": "identical",
+      "sha256": "86069f857c5cea4ab2549bb7aa9f984b46438d312edfa385f3b2256ad9b0ceff"
+    },
+    {
+      "path": "lib/benchmark.mjs",
+      "status": "identical",
+      "sha256": "733361a40550a902fbcf46ce6cdf77703e62c346b9c938ffda3c9d7979ce0c78"
+    },
+    {
+      "path": "lib/laws.mjs",
+      "status": "source_links_removed",
+      "sha256": "c914121fad8b2e07ea026ae61fca35d364d9e4e974e8bfe0d72b24efaf670290"
+    },
+    {
+      "path": "lib/levels.mjs",
+      "status": "source_links_removed",
+      "sha256": "3071b5f57cc18a8b093480398b5f354d7b5642cda134d0875db8f14e783df7b7"
+    },
+    {
+      "path": "lib/matrix-tools.mjs",
+      "status": "identical",
+      "sha256": "df57314e19fb75fefab1a40ebf4b458cdec2f5b39a2bda5d3a6bb1cf61b02b4f"
+    },
+    {
+      "path": "lib/omega.mjs",
+      "status": "identical",
+      "sha256": "3e75305a90200c77dcba6c6e84af656e1bf0efb09ac84d6c75b12ed13a7f6e6f"
+    },
+    {
+      "path": "lib/owner-check.mjs",
+      "status": "identical",
+      "sha256": "b6a110782a90098f192ccf8726cfc48ff9ff2a13e3f32b3c4d73fa9812d13f75"
+    },
+    {
+      "path": "lib/paired.mjs",
+      "status": "identical",
+      "sha256": "826c4b268ec1b07c9099c86fe0ac2807c4e406d0dec27aeaf30e04590f394fa1"
+    },
+    {
+      "path": "lib/phi.mjs",
+      "status": "identical",
+      "sha256": "ea6bdf9494ec2d32adeef89e13230400bd18dee23abf63db6219b77506ab7e9e"
+    },
+    {
+      "path": "lib/replay.mjs",
+      "status": "identical",
+      "sha256": "438eddba2744d59bd21a80dc41e833bc969e165c47d81a3437110b3310e09ac1"
+    },
+    {
+      "path": "lib/store.ts",
+      "status": "identical",
+      "sha256": "115893fcd337f971d7ede1ec1e6a007d71ee1df40f4858f816ef1054f64d2415"
+    },
+    {
+      "path": "lib/trial-protocol.mjs",
+      "status": "identical",
+      "sha256": "295fbd8f864474a5abf5b746cf68c6eb50b5fcce51c03d8e2857e965a19798a6"
+    },
+    {
+      "path": "lib/trials.mjs",
+      "status": "identical",
+      "sha256": "36696d94cfe4555c8e0212306b698fd68ea32d0557c09ed202eeb77580706a9a"
+    },
+    {
+      "path": "public/favicon.svg",
+      "status": "identical",
+      "sha256": "5b69a1cce9269cb38fe9d09bf4ffb9679aeaa95a6ce7ec1fd6a9b30ae0289870"
+    },
+    {
+      "path": "scripts/benchmark-import.test.mjs",
+      "status": "identical",
+      "sha256": "91122dd2f6e8dcf93b8eac335148795c06ad579b8c37f7282bb9dad1825aa34c"
+    },
+    {
+      "path": "scripts/paired.test.mjs",
+      "status": "identical",
+      "sha256": "b143b61d720d5a035e58dd22e84563f15e7a7e10b6566ffdb10bbe9efecc178d"
+    },
+    {
+      "path": "scripts/tests.mjs",
+      "status": "identical",
+      "sha256": "d1b49290073fac8eef86fc223cd7f6f7ff997273b5bc5c958998bdf16d229536"
+    },
+    {
+      "path": "scripts/trial-protocol.test.mjs",
+      "status": "identical",
+      "sha256": "abba91d538924b4d9198d85783e6808b9f9406999d59d7f2cdca993104cb7fcd"
+    },
+    {
+      "path": "scripts/trials.test.mjs",
+      "status": "identical",
+      "sha256": "dae4ee5b0d860b4322188076500cfad6ba3a13cdc70d728f41cbd97723d46f70"
+    },
+    {
+      "path": "tests/access.test.mjs",
+      "status": "identical",
+      "sha256": "4652e44533aca60148f0d5a9c3e82c302827349e29db0ad235f7d026023b2e1f"
+    },
+    {
+      "path": "tests/benchmark.test.mjs",
+      "status": "identical",
+      "sha256": "dbb5915680fef1e6d15c491b9d89a79b135261c6cb648e6bf6f809f00324bcb4"
+    },
+    {
+      "path": "tests/replay.test.mjs",
+      "status": "identical",
+      "sha256": "07e8e3cc2eae1143ff04ffc742049c9fc5b45368764244b504b7e27312cc277b"
+    }
+  ]
+}

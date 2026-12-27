@@ -1,7 +1,7 @@
 {
-  "title": "MATRIX — Beyond Reality: Three-Layer Universe and Internal Scientist",
+  "title": "MATRIX — Beyond Reality: Relational Dynamics, Memory and the Interactive Φ Laboratory",
   "upload_type": "software",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "creators": [
     {
       "name": "Pavlica, Daniel",
@@ -9,17 +9,23 @@
     }
   ],
   "language": "eng",
-  "description": "<p>MATRIX — Beyond Reality is a classical computational laboratory inspired by Daniel Pavlica’s Theory Φ. Three coupled levels and a bounded investigator make it possible to test causal identifiability, relational structure, shared information and the limits of inference. E01 detected violations in 27 of 32 blocks for each active source, with identical observations across sources. G1 reproduced the hierarchical trajectory with a finite-history rule in all 16 blocks. In SCI-v1 the hybrid investigator showed no significant advantage over active symbolic inference across 12 paired blocks (two-sided sign test p = 0.774414). The simulation provides no empirical confirmation of Theory Φ. MIT covers original software. CC BY 4.0 covers original documentation, the accompanying paper and released result summaries.</p>",
+  "description": "<p>Can a network use a record of past relationships to change its future interactions? This second software edition of MATRIX brings together two executable models inspired by Daniel Pavlica’s Theory Φ. The original three-layer simulation includes a bounded internal investigator. The new interactive laboratory implements a 24-node binary network with evolving mutual information, prediction and memory feedback. The models run separately.</p><p>Users can replay single interventions, run matched hypothesis tests across starting states, compare probabilistic forecasts from AI models or configurations, and analyse their own paired observations. The archive includes source code, a local interface, control experiments, reproducibility checks and a guide to assumptions and limitations.</p><p>With the published example inputs, changing one bit produced 1,928 differences in 9,216 subsequent node comparisons. Changing diagnostic variables alone produced none. The effect of memory feedback on mean Φ remained inconclusive. The initial families and update rules are specified by construction. The results describe behavior inside these models. A derivation from first principles and independent physical validation remain open.</p><p>Original software uses MIT. Documentation and released summaries use CC BY 4.0.</p>",
   "access_right": "open",
   "license": "mit",
   "keywords": [
     "Theory Φ",
-    "hierarchical simulation",
+    "relational dynamics",
+    "memory feedback",
+    "computational experiment",
     "causal identifiability",
-    "autonomous investigation",
+    "AI forecasting",
     "reproducible research"
   ],
   "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.5281/zenodo.25135096",
+      "relation": "cites"
+    },
     {
       "identifier": "https://doi.org/10.5281/zenodo.24431172",
       "relation": "cites"
@@ -38,6 +44,7 @@
     }
   ],
   "references": [
+    "Pavlica, D. (2026). MATRIX — Beyond Reality: A Three-Layer Computational Universe and an Autonomous Internal Investigator Inspired by Theory Φ. Zenodo. https://doi.org/10.5281/zenodo.25135096",
     "Pavlica, D. (2026). The Language of Φ: Relations, Memory, and the Limits of Distinguishability. 2.0. Zenodo. https://doi.org/10.5281/zenodo.24431172",
     "Pavlica, D., & Chodounský, M. (2026). The Language of Φ: Relations, Process and Memory. 1.0. Zenodo. https://doi.org/10.5281/zenodo.23853695",
     "Pavlica, D. (2026). Evidence and reproducibility boundaries in a multi-domain research programme motivated by Theory Φ. 1.0. Zenodo. https://doi.org/10.5281/zenodo.23943896",

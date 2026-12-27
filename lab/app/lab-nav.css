@@ -1,0 +1,13 @@
+.mx-header{width:min(92%,1320px);margin:0 auto;border-bottom:1px solid #293949;min-height:80px;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center}
+.mx-header a{text-decoration:none;display:inline-flex;align-items:center;color:#b9cbda}
+.mx-header .mx-logo{letter-spacing:.145em;color:#effffe;font-size:1.16rem;font-weight:650;gap:8px;justify-self:start}
+.mx-logo span{color:#91f5d9;font:1.72rem Georgia,serif}
+.mx-header .locales{justify-self:end;padding-left:0;border-left:0}
+.mx-header nav{align-self:stretch;gap:clamp(20px,3vw,48px)}
+.mx-header nav a{position:relative;gap:9px;font-size:.98rem;min-height:48px;height:100%;font-weight:550;white-space:nowrap}
+.mx-header nav a[aria-current],.mx-header a:hover{color:#91f5d9}
+.mx-header nav a[aria-current]:after{content:'';position:absolute;inset:auto 0 -1px;height:2px;background:#87ecd0;box-shadow:0 -4px 16px #91f5d926}
+.mx-header nav a svg{width:18px;height:18px}
+@media(max-width:860px){.mx-header{grid-template-columns:1fr auto;row-gap:0;padding-top:13px}.mx-header nav{grid-column:1/-1;grid-row:2;justify-content:center;gap:7vw}.mx-header .locales{grid-column:2;grid-row:1}.mx-header .mx-logo{font-size:1.03rem}.mx-logo img{width:33px;height:33px}}
+@media(max-width:570px){.mx-header nav{justify-content:space-between;gap:0}.mx-header nav a{font-size:.89rem;gap:6px;min-height:50px}.mx-header nav a svg{width:16px;height:16px}}
+@media(max-width:408px){.mx-header nav a svg{display:none}}

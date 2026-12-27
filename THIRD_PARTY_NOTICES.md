@@ -1,5 +1,11 @@
 # Third-party notices
 
+## MATRIX Φ laboratory
+
+The laboratory uses React 19.2.6, React DOM 19.2.6, lucide-react 1.31.0 and Vite 8.0.13. Their exact dependency tree, package locations, integrity values and package licence metadata are in [package-lock.json](lab/package-lock.json). Install with npm in the lab directory. Retain the applicable package and icon notices when redistributing a bundled build. Hosting adapters reference the original framework and service bindings. No hosted runtime is included.
+
+## Three-layer simulator
+
 The source archive ships no dependency wheels, runtime or third-party source tree. Install the exact locked versions with uv. Each dependency retains its own terms. This inventory covers the lock, including optional and development packages, and the build backend. The links point to version metadata. Wheel contents and bundled native libraries may carry further notices. Preserve those notices if redistributing binaries.
 
 QuickJS-NG is installed separately. The binding's source distribution includes the MIT notice of Ganesh Viswanathan. Its JavaScript engine includes the permissive notices of Fabrice Bellard, Charlie Gordon, Ben Noordhuis and Saúl Ibarra Corretgé. See the [binding project](https://github.com/genotrance/quickjs-ng). The Python runtime and uv installer are separate prerequisites.
